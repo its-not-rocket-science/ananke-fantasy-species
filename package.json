@@ -1,0 +1,26 @@
+{
+  "name": "@its-not-rocket-science/ananke-fantasy-species",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Fantasy species body-plan and archetype pack for @its-not-rocket-science/ananke",
+  "license": "MIT",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "files": ["dist"],
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest run",
+    "prepublishOnly": "npm run build && npm run test"
+  },
+  "dependencies": {
+    "@its-not-rocket-science/ananke": "^0.1.1"
+  },
+  "devDependencies": {
+    "typescript": "^5.5.4",
+    "vitest": "^2.1.8"
+  }
+}
