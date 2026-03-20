@@ -9,7 +9,7 @@
  * intentional — species definitions are a Tier 2 / experimental surface.
  */
 
-import type { SpeciesDefinition } from "@its-not-rocket-science/ananke/species";
+import type { SpeciesDefinition } from "@its-not-rocket-science/ananke/dist/src/species.js";
 import {
   ELF_SPECIES,
   DWARF_SPECIES,
@@ -27,7 +27,7 @@ import {
   HEECHEE_SPECIES,
   ALL_SPECIES,
   generateSpeciesIndividual,
-} from "@its-not-rocket-science/ananke/species";
+} from "@its-not-rocket-science/ananke/dist/src/species.js";
 
 // Re-export built-in species so consumers can import directly from this package
 export {
