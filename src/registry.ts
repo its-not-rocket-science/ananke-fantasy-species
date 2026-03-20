@@ -9,9 +9,7 @@
  * intentional — species definitions are a Tier 2 / experimental surface.
  */
 
-// The ananke package compiles species.ts into dist/src/species.js but does not
-// re-export it from the root index. Import the internal module directly.
-import type { SpeciesDefinition } from "@its-not-rocket-science/ananke/dist/src/species.js";
+import type { SpeciesDefinition } from "@its-not-rocket-science/ananke/species";
 import {
   ELF_SPECIES,
   DWARF_SPECIES,
@@ -29,7 +27,7 @@ import {
   HEECHEE_SPECIES,
   ALL_SPECIES,
   generateSpeciesIndividual,
-} from "@its-not-rocket-science/ananke/dist/src/species.js";
+} from "@its-not-rocket-science/ananke/species";
 
 // Re-export built-in species so consumers can import directly from this package
 export {
