@@ -17,7 +17,11 @@
       "@its-not-rocket-science/ananke/dist/src/species.js": [
         "./node_modules/@its-not-rocket-science/ananke/dist/src/species.d.ts"
       ]
-    }
+    },
+    "rootDir": "."
   },
-  "include": ["src", "test"]
+  "include": [
+    "src",
+    "test"
+  ]
 }
