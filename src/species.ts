@@ -9,6 +9,7 @@ export * from "./halfling/index.js";
 export * from "./troll/index.js";
 export * from "./goblin/index.js";
 export * from "./giant/index.js";
+export * from "./historical-battles/index.js";
 
 import { ELF_SPECIES } from "./elf/species.js";
 import { DWARF_SPECIES } from "./dwarf/species.js";

@@ -1,6 +1,6 @@
 # ananke-fantasy-species
 
-Physically grounded `SpeciesDefinition`, `Archetype`, and `BodyPlan` exports for seven fantasy species: Elf, Dwarf, Orc, Halfling, Troll, Goblin, and Giant.
+Physically grounded `SpeciesDefinition`, `Archetype`, and `BodyPlan` exports for seven fantasy species: Elf, Dwarf, Orc, Halfling, Troll, Goblin, and Giant. The package also ships a first historical battle module for a scaled Agincourt engagement.
 
 ## Included exports
 
@@ -12,10 +12,11 @@ Physically grounded `SpeciesDefinition`, `Archetype`, and `BodyPlan` exports for
 - `GOBLIN_BODY_PLAN`, `GOBLIN_ARCHETYPE`, `GOBLIN_SPECIES`
 - `GIANT_BODY_PLAN`, `GIANT_ARCHETYPE`, `GIANT_SPECIES`
 - `FANTASY_SPECIES`, `ALL_SPECIES`, and registry helpers
+- `AGINCOURT_SCENARIO`, Agincourt force archetypes, and historical battle validation/loading helpers
 
 ## Physical grounding
 
-Each species folder contains a `sources.md` file with the analogue and citations used to keep the numbers tied to real biological or biomechanical references.
+Each species folder contains a `sources.md` file with the analogue and citations used to keep the numbers tied to real biological or biomechanical references. Historical battle folders use the same pattern to explain force composition, terrain, and scenario scaling choices.
 
 ## Testing
 

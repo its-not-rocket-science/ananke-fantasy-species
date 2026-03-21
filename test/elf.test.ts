@@ -13,6 +13,13 @@ describe("Elf", () => {
     expect(ELF_SPECIES.archetype).toBe(ELF_ARCHETYPE);
   });
 
+  it("uses a custom body plan whose nominal mass matches the archetype baseline", () => {
+    const totalMass = ELF_BODY_PLAN.segments.reduce((sum, segment) => sum + segment.mass_kg, 0);
+
+    expect(ELF_BODY_PLAN.id).toBe("elf_humanoid");
+    expect(totalMass).toBe(ELF_ARCHETYPE.mass_kg);
+  });
+
   it("survives 200 idle ticks", () => {
     expect(() => expectSpeciesSurvivesTicks(ELF_SPECIES, 200)).not.toThrow();
   });
